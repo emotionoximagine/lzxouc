@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+fastapi<1,>=0.115
+uvicorn<1,>=0.30
+httpx<1,>=0.27
